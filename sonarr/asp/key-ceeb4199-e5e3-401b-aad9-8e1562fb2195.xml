@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<key id="ceeb4199-e5e3-401b-aad9-8e1562fb2195" version="1">
+  <creationDate>2026-12-03T13:55:36.7730037Z</creationDate>
+  <activationDate>2026-12-03T13:55:36.5670054Z</activationDate>
+  <expirationDate>2027-03-03T13:55:36.5670054Z</expirationDate>
+  <descriptor deserializerType="Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60">
+    <descriptor>
+      <encryption algorithm="AES_256_CBC" />
+      <validation algorithm="HMACSHA256" />
+      <masterKey p4:requiresEncryption="true" xmlns:p4="http://schemas.asp.net/2015/03/dataProtection">
+        <!-- Warning: the key below is in an unencrypted form. -->
+        <value>3sWAfG+rkIRVbsl5lGY/BUHRCnEY7OxQ092c2cGng1tZa8W/FVukO74xCiNN8rZmTcmY4cz0y0d5QBK5s7dWLA==</value>
+      </masterKey>
+    </descriptor>
+  </descriptor>
+</key>

@@ -1,0 +1,25 @@
+(W) 2026-12-03T21:01:58 - Load Qt translation failed. Temporarily falling back to English. Locale not found: C.
+(W) 2026-12-03T21:01:58 - Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: C.
+(N) 2026-12-03T21:01:58 - qBittorrent v5.3.1 started. Process ID: 153
+(N) 2026-12-03T21:01:58 - Using config directory: /config/qBittorrent
+(N) 2026-12-03T21:01:58 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-12-03T21:01:58 - Peer ID: "-qB5310-"
+(I) 2026-12-03T21:01:58 - HTTP User-Agent: "qBittorrent/5.3.1"
+(I) 2026-12-03T21:01:58 - Distributed Hash Table (DHT) support: ON
+(I) 2026-12-03T21:01:58 - Local Peer Discovery support: ON
+(I) 2026-12-03T21:01:58 - Peer Exchange (PeX) support: ON
+(I) 2026-12-03T21:01:58 - Anonymous mode: OFF
+(I) 2026-12-03T21:01:58 - Encryption support: ON
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "172.21.0.6". Port: "TCP/6881"
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "172.21.0.6". Port: "UTP/6881"
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-12-03T21:01:58 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(W) 2026-12-03T21:01:58 - Couldn't load IP geolocation database. Reason: File open error. File: "/config/qBittorrent/GeoDB/dbip-country-lite.mmdb". Error: "No such file or directory"
+(N) 2026-12-03T21:01:58 - Using built-in WebUI.
+(W) 2026-12-03T21:01:58 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-12-03T21:01:58 - WebUI: Now listening on IP: *, port: 8081
+(I) 2026-12-03T21:01:59 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Dec 1 09:37:53 2026.
+(I) 2026-12-03T21:01:59 - Successfully updated IP geolocation database.
+(I) 2026-12-03T21:02:02 - Detected external IP. IP: "158.140.191.75"
